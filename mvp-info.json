@@ -1,0 +1,19 @@
+{
+  "name": "AARbDesk — Automotive Arbitration Case Management",
+  "slug": "aarbdesk-automotive-arbitration-case-management",
+  "created_at": "2026-08-17T17:15:30.390Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://aarbdesk-automotive-arbitration-case-management-web.onrender.com",
+    "backend_prod": "https://aarbdesk-automotive-arbitration-case-management-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
